@@ -5,4 +5,4 @@ I'm very passionate about open source software. Trying to make Met/Ocean science
 
 ### Social
 
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/mastodon.svg' alt='mastodon' height='40' style='background-color:red;' />]([https://twitter.com/ocefpaf](https://fosstodon.org/@ocefpaf)https://fosstodon.org/@ocefpaf)
+[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/mastodon.svg' alt='mastodon' height='40' style='background-color:red;' />](https://fosstodon.org/@ocefpaf)
